@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "The agent insisted on a 400-line config file to print hello world: hardcoding a greeting without feature flags and a rollback plan is how outages start.";
+  "The agent needed a 400-line config file to print hello world in case hello required a feature flag, a rollback, and legal sign-off.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const outputPath = join(outputDir, "entry.txt");
